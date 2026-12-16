@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "1.3.19",
+  "versionCode": 78,
+  "versionName": "1.3.20",
   "notes": "Радио: встроенный каталог российских станций, популярные общероссийские станции в начале списка, исправлен вывод Кирова без выбора города.",
   "apkUrl": "https://github.com/personalpro24-rgb/PULSE-Updates/raw/refs/heads/main/PULSE.apk"
 }
