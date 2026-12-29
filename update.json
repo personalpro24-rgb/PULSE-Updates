@@ -1,9 +1,9 @@
 {
     "apkUrl":  "https://github.com/personalpro24-rgb/PULSE-Updates/raw/refs/heads/main/PULSE.apk",
-    "versionName":  "1.3.28",
+    "versionName":  "1.3.29",
     "certificateSha256":  "3d8360982d5aeb0a7d20208bb67455483e99ed6a74cdccbd47de27dc469e9448",
-    "sha256":  "9a0b3dc7ff19d219be93e51f20aa96bcf76015a915d33eaa0186aeb78f701af5",
-    "versionCode":  86,
-    "sourceCommit":  "6376d84476a39bd4a9d51cff0ad6fc502b9f37e9",
-    "notes":  "Исправлена конфликтующая цветовая ссылка иконки PULSE\n\nИспользуется отдельный ресурс pulse_launcher_background, чтобы не конфликтовать с существующими цветами APK. Изменение только иконки и скрипта локальной подготовки."
+    "sha256":  "17c5b7f47f74e3eec5991c1d970cd7c9a92b3f947a448f154c5f81d2fdc43402",
+    "versionCode":  87,
+    "sourceCommit":  "7cd0841e84581e90883cf628d1611344dfde9aa1",
+    "notes":  "Добавлена кнопка «Трансляция» для музыки и радио: выбор аудиоустройства Android, подключение Bluetooth и системная трансляция на совместимый телевизор. Сохранены подпись, дизайн и автообновление."
 }
