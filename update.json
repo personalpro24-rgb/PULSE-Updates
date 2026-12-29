@@ -1,9 +1,9 @@
 {
     "apkUrl":  "https://github.com/personalpro24-rgb/PULSE-Updates/raw/refs/heads/main/PULSE.apk",
-    "versionName":  "1.3.29",
+    "versionName":  "1.3.30",
     "certificateSha256":  "3d8360982d5aeb0a7d20208bb67455483e99ed6a74cdccbd47de27dc469e9448",
-    "sha256":  "17c5b7f47f74e3eec5991c1d970cd7c9a92b3f947a448f154c5f81d2fdc43402",
-    "versionCode":  87,
-    "sourceCommit":  "7cd0841e84581e90883cf628d1611344dfde9aa1",
-    "notes":  "Добавлена кнопка «Трансляция» для музыки и радио: выбор аудиоустройства Android, подключение Bluetooth и системная трансляция на совместимый телевизор. Сохранены подпись, дизайн и автообновление."
+    "sha256":  "778f8dbb5cf91119087aae8a1275f6bbc795d2f0c53f0c7a652d90c4431e53f4",
+    "versionCode":  88,
+    "sourceCommit":  "8a9ccae383ec9d2b8336fec0d503f7cfd20d6621",
+    "notes":  "Трансляция, Поделиться и Скачать теперь одинаковой ширины, иконки над текстом. Остальные функции без изменений."
 }
