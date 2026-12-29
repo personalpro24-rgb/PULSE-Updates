@@ -1,6 +1,9 @@
 {
-  "versionCode": 79,
-  "versionName": "1.3.21",
-  "notes": "Теперь каждое обновление показывает собственный список изменений. Убрано повторение старого описания радио.",
-  "apkUrl": "https://github.com/personalpro24-rgb/PULSE-Updates/raw/refs/heads/main/PULSE.apk"
+    "apkUrl":  "https://github.com/personalpro24-rgb/PULSE-Updates/raw/refs/heads/main/PULSE.apk",
+    "versionName":  "1.3.25",
+    "certificateSha256":  "3d8360982d5aeb0a7d20208bb67455483e99ed6a74cdccbd47de27dc469e9448",
+    "sha256":  "388c695f91d1e40347b22797a9c707f14b7dd78575fb8d0d9472bf20aac4840d",
+    "versionCode":  83,
+    "sourceCommit":  "b7922681c63eca0de9656ac24317767f5e0dd370",
+    "notes":  "Сменился ключ подписи. Один раз удалите старую версию PULSE (локальные данные могут быть удалены) и установите новый APK. Дальнейшие обновления — поверх приложения. Сборка PULSE перенесена на ПК. Новый постоянный ключ подписи, обновления через приложение. Радио и дизайн сохранены."
 }
